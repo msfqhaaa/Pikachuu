@@ -1,0 +1,157 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white
+}
+
+header {
+    background-color: #0077BE; /* Biru Laut */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-family: 'Segoe UI', cursive; /* Font yang lebih playful */
+    font-size: 2.5em;
+    margin: 0;
+}
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#character-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Gaya Kartu Tokoh */
+.character-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.character-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.character-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; /* Memastikan gambar pas dan tidak terdistorsi */
+    border-bottom: 4px solid #00b4d8; /* Aksen biru muda */
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h2 {
+    margin-top: 0;
+    color: #0077b6; /* Aksen merah */
+    font-size: 1.8em;
+}
+
+.card-content p {
+    margin: 5px 0;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.description {
+    margin-top: 15px;
+    font-style: italic;
+    color: #333;
+    line-height: 1.4;
+    text-align: justify;
+}
+
+.role-tag {
+    display: inline-block;
+    background-color: #48cae4;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    margin-top: 10px;
+    font-size: 0.8em;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #0077b6;
+    color: white (135, 71, 71);
+    font-size: 0.9em;
+}
+/* style.css */
+
+/* ... (Gaya CSS yang sudah ada di Moana 2) ... */
+
+/* Gaya untuk deskripsi */
+.description {
+    /* **PENTING: Menyembunyikan elemen secara default** */
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.7s ease-in-out, opacity 0.5s ease;
+    padding-top: 0; /* Pastikan tidak ada padding saat tersembunyi */
+}
+
+/* Gaya saat deskripsi ingin ditampilkan (akan ditambahkan oleh JS) */
+.description.show {
+    max-height: 500px; /* Nilai besar agar konten terlihat */
+    opacity: 1;
+    padding-top: 15px; /* Tambahkan padding saat muncul */
+}
+
+/* Gaya agar foto terlihat bisa dipencet */
+.character-card img {
+    /* ... (gaya gambar yang sudah ada) ... */
+    cursor: pointer; /* Kursor tangan */
+    transition: filter 0.2s;
+}
+
+.character-card img:hover {
+    filter: brightness(90%);
+}
+
+/* Untuk latar belakang seluruh halaman */
+body {
+    background-image: url('Shipwrecked - View of Mount Moku from beach.jpg');
+    
+    /* Properti tambahan agar tampilannya bagus (SANGAT DISARANKAN): */
+    
+    /* Mencegah gambar berulang */
+    background-repeat: no-repeat;
+    
+    /* Menjaga gambar agar menutupi seluruh area tanpa distorsi */
+    background-size: cover; 
+    
+    /* Memastikan gambar tetap di tempatnya saat halaman digulir */
+    background-attachment: fixed; 
+    
+    /* Memposisikan gambar agar berada di tengah */
+    background-position: center center;
+}
+
+/* Contoh untuk elemen div tertentu */
+.header-hero {
+    background-image: url('../images/hero-beach.png');
+    background-size: cover;
+    height: 400px; /* Harus diberi tinggi agar gambar terlihat */
+}
